@@ -1,0 +1,13 @@
+2026-03-20 14:20:10,290 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-03-20 14:20:12,186 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:20:12,198 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:21:57,977 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-03-20 14:22:00,122 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:22:00,122 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:23:58,503 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-03-20 14:24:00,585 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:24:00,617 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-03-20 14:53:03,314 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-03-20 14:53:03,314 - INFO - Order response: {'orderId': 250900, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-03-20 14:57:28,216 - INFO - Placing order: BTCUSDT BUY MARKET
+2026-03-20 14:57:28,216 - INFO - Order response: {'orderId': 340732, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 'market_price'}
